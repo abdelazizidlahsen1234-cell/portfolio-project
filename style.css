@@ -1,0 +1,273 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap");
+/* about tout*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family:"poppins", serif;
+}
+
+/*about body*/
+body {
+    background-color: #222831;
+}
+
+/*about headerbatyle*/
+ header {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin: 10px auto;
+    max-width: 1200px;
+ }
+
+ /*about logo*/
+ .logo {
+    color: white;
+ }
+
+ /*about navbar*/
+.navbar ul{
+    display: flex;
+    list-style: none;
+    gap: 20px ;
+}
+
+/*about link*/
+.navbar a {
+    text-decoration: none;
+    color: white;
+}
+
+/*about a:hover*/
+.navbar a:hover {
+  color: rgb(132, 73, 113);
+}
+
+/*about hr opacity*/
+hr {
+    opacity:10%;
+}
+
+
+/*about hero style*/
+.hero {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin: 4rem auto;
+    max-width: 1200px;
+}
+
+/*about arrow style*/
+.arrow {
+    position:absolute;
+    transform: translateX(-5.5rem) translateY(1.5rem);
+}
+
+/*about herosub style*/
+.herosub {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+ 
+/*about name style*/
+.nom{
+   font-size: 3rem;
+    color: #eeee;
+}
+
+/*about title style*/
+.title {
+    font-size: 4rem;
+    color:#00adb5;
+}
+
+/*about hero botons */
+.herobotns{
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+/*about herme style*/
+.herme {
+    background-color: #00adb5;
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1.5rem;
+    text-shadow: 0px 4px 4px rgba(0,0,0,0.5);
+    border-radius: 25%;
+}
+
+/*about cv style*/
+.cv {
+    display:flex;
+    background-color: rgba(57, 62, 70,0.75);
+    color: white;
+    text-decoration: none;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 1.5);
+    border-radius: 25%;
+    padding:0.5rem 1.5rem;
+    align-items: center;
+    gap: 1rem;
+    backdrop-filter:blur(4px);
+}
+
+/*section 2 aboutme style*/
+.aboutme {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5rem;
+    max-width: 1200px;
+    gap: 10rem;
+}
+
+/* aboute textcontainer style*/
+.textcontainer {
+    display:flex;
+    flex-direction:column;
+}
+
+/*about texttitle style*/
+.texttitle {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 2rem;
+}
+
+/*about textabout style*/
+.textabout {
+    color: #00adb5;
+}
+
+/*about textme style*/
+.textme{
+    color: white;
+}
+
+/* about aboutmep style */
+.aboutmep {
+    text-align: justify;
+    color:rgba(238, 238, 238,0.75) ;
+}
+
+/*about works syle*/
+.works {
+    background-image: url(assets/assets/svg/background.svg);
+    padding: 10rem 10rem;
+    margin: 5rem 5rem;
+}
+.workscontianre{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: left;
+    margin: 5rem auto;
+    max-width: 1200px;
+}
+
+/*about projecttile style*/
+.projecttile{
+    display: flex;
+    align-items: center;
+    justify-content: left ;
+    gap: 10px;
+    font-size:2rem;
+}
+
+/*about works ul style*/
+.works ul{
+    display:flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    list-style-type: none;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/*about works ul li style */
+.works li{
+    border-radius: 16%;
+    background-color: rgba(57,62,70,0.5);
+    backdrop-filter: blur(4px) ;
+    padding: 1rem 4rem;
+}
+
+/*about works ul images*/
+.works li img {
+     width: 200px;
+    height: 200px;
+    object-fit: contain;
+    transition: transform 0.2s;
+}
+
+/*about li img hover*/
+.works li img:hover{
+    transform: scale(1.5);
+}
+
+/*  about text container*/
+.contactcontianer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    gap: 3rem;
+    margin: 2rem auto;
+    max-width: 1200px;
+}
+
+/*about contact title*/
+.textcontianer{
+    display:flex;
+    align-items: center;
+    justify-content:center;
+    gap: 5px;
+    margin-bottom: 2rem;
+    font-size: 2rem;  
+}
+
+/*about contact style*/
+.contact{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10rem;
+    margin-right: 12rem;
+}
+
+.contact h3, .contact a{
+    color: #eeee;
+    text-decoration: none;
+}
+
+
+.emailandphone{
+    display: flex;
+    align-items: center;
+    justify-content:center;
+   gap: 1rem;
+}
+
+.socialmedia a{
+    display:inline;
+    align-items: center;
+    border-radius: 50px;
+    justify-content: center;
+    background-color: rgba(57, 62, 70, 0.5);
+    backdrop-filter: blur(4px);
+    margin:20px;
+    padding: 21px;
+    text-decoration: none;
+}
+
+
+.socialmedia img{
+    width: 30px;
+    height: 30px;
+}
